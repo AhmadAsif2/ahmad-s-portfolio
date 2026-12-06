@@ -1,13 +1,16 @@
 // All site content lives here. Edit this file to update the portfolio.
 
+// Prefix for files in /public, so they resolve under the GitHub Pages sub-path.
+const asset = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+
 export const profile = {
   name: "Ahmad Asif",
   role: "Software Engineer",
   company: "Techtics.AI",
   location: "Lahore, Pakistan",
   email: "ahmadswe401@gmail.com",
-  photo: "/ahmad.webp",
-  resume: "/Ahmad-Asif-Resume.pdf",
+  photo: asset("/ahmad.webp"),
+  resume: asset("/Ahmad-Asif-Resume.pdf"),
   links: {
     github: "https://github.com/AhmadAsif2",
     linkedin: "https://www.linkedin.com/in/ahmadasif2",

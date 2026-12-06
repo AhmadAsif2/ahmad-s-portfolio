@@ -14,6 +14,8 @@ const serif = Newsreader({
 const description = `${profile.name}: ${profile.role} at ${profile.company}. Full-stack engineer working with React, Next.js, Nuxt.js, Laravel, PHP and Node.js.`;
 
 export const metadata: Metadata = {
+  // Origin only: asset paths already include the base path.
+  metadataBase: new URL(new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").origin),
   title: `${profile.name} · ${profile.role}`,
   description,
   openGraph: {
